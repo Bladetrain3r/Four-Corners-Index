@@ -3,7 +3,7 @@
     "retail": 2,
     "wholesale": 1
   },
-  "inputs_sha256": "fc77d7f61c0a0bb3333b8d9ffea06d9ef16b0bf6229f6bfbc223657c9edf9230",
+  "inputs_sha256": "516f0d2583f4900481e7cab047ffe582e73462d0479674571084b36006c3f182",
   "ledger_lines": 658,
   "method_doc_version": 4,
   "published": "2026-11-28",
@@ -43,7 +43,7 @@
     "eia/henry_hub_monthly": "67b08ce4f27f0a7750891f7139e84adb930a01c6c271ee3e8c208fe6664c149e",
     "eia/retail_price": "e9cd5b3d10df9a0bef42df94abd857e1f3153e46b3763a351580ee42510ef373",
     "ember/monthly_generation": "98c12ba74eae3378ca6c5ca61219337f508cb877ec3bf4df1b20c11a935e4d64",
-    "ember/prices_daily": "b29f4aa13d8cd0720d3170139dc74236e857c34fa5a28712f9eab4afc51d933b",
+    "ember/prices_daily": "ad9897d69f3da889ebd321607b6dafca5edd2ffb760ba96a6f37a4c88b172cbb",
     "ember/prices_monthly": "c4393fcb5da7d4d9f4934c1671391f442717ed24f235e0e40116e4152567d241",
     "ember/yearly_generation": "43db1b75e3ae16eff5fc62a4bfa1f10876efa24af953e0069a939441ea95c616",
     "eurostat/nrg_cb_e": "d7edf54b05278a8a80288a6dc6c97b8e9fb21e0bce1f0fc6d62b4321a5c59011",
