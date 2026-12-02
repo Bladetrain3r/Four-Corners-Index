@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-02",
   "name": "monthly_generation",
-  "raw_sha256": "98c12ba74eae3378ca6c5ca61219337f508cb877ec3bf4df1b20c11a935e4d64",
-  "retrieved_at": "2026-11-18T05:19:41Z",
+  "raw_sha256": "bd3648ef53097f5eb0c0a1e69856826de994c9717ae35d233e24b37ab3115685",
+  "retrieved_at": "2026-12-02T05:27:40Z",
   "role": "primary",
-  "rows": 9152,
+  "rows": 9165,
   "since": "2015-01-01",
   "source": "ember",
   "url": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv"

@@ -19,8 +19,8 @@ ember:yearly:emissions_intensity,EU,mix,,total,,2020-01-01,2020-12-31,261.197,gC
 ember:yearly:emissions_intensity,EU,mix,,total,,2021-01-01,2021-12-31,272.527,gCO2e/kWh,,,primary
 ember:yearly:emissions_intensity,EU,mix,,total,,2022-01-01,2022-12-31,291.568,gCO2e/kWh,,,primary
 ember:yearly:emissions_intensity,EU,mix,,total,,2023-01-01,2023-12-31,236.005,gCO2e/kWh,,,primary
-ember:yearly:emissions_intensity,EU,mix,,total,,2024-01-01,2024-12-31,211.629,gCO2e/kWh,,,primary
-ember:yearly:emissions_intensity,EU,mix,,total,,2025-01-01,2025-12-31,210.851,gCO2e/kWh,,,primary
+ember:yearly:emissions_intensity,EU,mix,,total,,2024-01-01,2024-12-31,211.631,gCO2e/kWh,,,primary
+ember:yearly:emissions_intensity,EU,mix,,total,,2025-01-01,2025-12-31,210.839,gCO2e/kWh,,,primary
 ember:yearly:emissions_intensity,GB,mix,,total,,2015-01-01,2015-12-31,397.778,gCO2e/kWh,,,primary
 ember:yearly:emissions_intensity,GB,mix,,total,,2016-01-01,2016-12-31,333.442,gCO2e/kWh,,,primary
 ember:yearly:emissions_intensity,GB,mix,,total,,2017-01-01,2017-12-31,302.179,gCO2e/kWh,,,primary
@@ -196,7 +196,7 @@ ember:yearly:generation,EU,mix,,bioenergy,,2021-01-01,2021-12-31,171.56,TWh,,,pr
 ember:yearly:generation,EU,mix,,bioenergy,,2022-01-01,2022-12-31,165.27,TWh,,,primary
 ember:yearly:generation,EU,mix,,bioenergy,,2023-01-01,2023-12-31,156.84,TWh,,,primary
 ember:yearly:generation,EU,mix,,bioenergy,,2024-01-01,2024-12-31,156.85,TWh,,,primary
-ember:yearly:generation,EU,mix,,bioenergy,,2025-01-01,2025-12-31,155.814,TWh,,,primary
+ember:yearly:generation,EU,mix,,bioenergy,,2025-01-01,2025-12-31,155.084,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2015-01-01,2015-12-31,705.03,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2016-01-01,2016-12-31,659.16,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2017-01-01,2017-12-31,638.86,TWh,,,primary
@@ -207,7 +207,7 @@ ember:yearly:generation,EU,mix,,coal,,2021-01-01,2021-12-31,419.0,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2022-01-01,2022-12-31,448.43,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2023-01-01,2023-12-31,318.59,TWh,,,primary
 ember:yearly:generation,EU,mix,,coal,,2024-01-01,2024-12-31,271.83,TWh,,,primary
-ember:yearly:generation,EU,mix,,coal,,2025-01-01,2025-12-31,259.205,TWh,,,primary
+ember:yearly:generation,EU,mix,,coal,,2025-01-01,2025-12-31,259.132,TWh,,,primary
 ember:yearly:generation,EU,mix,,demand,,2015-01-01,2015-12-31,2863.724,TWh,,,primary
 ember:yearly:generation,EU,mix,,demand,,2016-01-01,2016-12-31,2892.057,TWh,,,primary
 ember:yearly:generation,EU,mix,,demand,,2017-01-01,2017-12-31,2918.437,TWh,,,primary
@@ -217,8 +217,8 @@ ember:yearly:generation,EU,mix,,demand,,2020-01-01,2020-12-31,2767.067,TWh,,,pri
 ember:yearly:generation,EU,mix,,demand,,2021-01-01,2021-12-31,2882.311,TWh,,,primary
 ember:yearly:generation,EU,mix,,demand,,2022-01-01,2022-12-31,2790.359,TWh,,,primary
 ember:yearly:generation,EU,mix,,demand,,2023-01-01,2023-12-31,2709.753,TWh,,,primary
-ember:yearly:generation,EU,mix,,demand,,2024-01-01,2024-12-31,2759.479,TWh,,,primary
-ember:yearly:generation,EU,mix,,demand,,2025-01-01,2025-12-31,2775.878,TWh,,,primary
+ember:yearly:generation,EU,mix,,demand,,2024-01-01,2024-12-31,2759.449,TWh,,,primary
+ember:yearly:generation,EU,mix,,demand,,2025-01-01,2025-12-31,2773.447,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2015-01-01,2015-12-31,394.84,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2016-01-01,2016-12-31,464.77,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2017-01-01,2017-12-31,523.62,TWh,,,primary
@@ -229,7 +229,7 @@ ember:yearly:generation,EU,mix,,gas,,2021-01-01,2021-12-31,547.04,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2022-01-01,2022-12-31,533.95,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2023-01-01,2023-12-31,454.82,TWh,,,primary
 ember:yearly:generation,EU,mix,,gas,,2024-01-01,2024-12-31,431.23,TWh,,,primary
-ember:yearly:generation,EU,mix,,gas,,2025-01-01,2025-12-31,466.937,TWh,,,primary
+ember:yearly:generation,EU,mix,,gas,,2025-01-01,2025-12-31,467.231,TWh,,,primary
 ember:yearly:generation,EU,mix,,hydro,,2015-01-01,2015-12-31,336.0,TWh,,,primary
 ember:yearly:generation,EU,mix,,hydro,,2016-01-01,2016-12-31,345.6,TWh,,,primary
 ember:yearly:generation,EU,mix,,hydro,,2017-01-01,2017-12-31,294.34,TWh,,,primary
@@ -240,7 +240,7 @@ ember:yearly:generation,EU,mix,,hydro,,2021-01-01,2021-12-31,348.25,TWh,,,primar
 ember:yearly:generation,EU,mix,,hydro,,2022-01-01,2022-12-31,276.11,TWh,,,primary
 ember:yearly:generation,EU,mix,,hydro,,2023-01-01,2023-12-31,330.44,TWh,,,primary
 ember:yearly:generation,EU,mix,,hydro,,2024-01-01,2024-12-31,369.68,TWh,,,primary
-ember:yearly:generation,EU,mix,,hydro,,2025-01-01,2025-12-31,325.261,TWh,,,primary
+ember:yearly:generation,EU,mix,,hydro,,2025-01-01,2025-12-31,325.258,TWh,,,primary
 ember:yearly:generation,EU,mix,,net_imports,,2015-01-01,2015-12-31,-6.65,TWh,,,primary
 ember:yearly:generation,EU,mix,,net_imports,,2016-01-01,2016-12-31,0.65,TWh,,,primary
 ember:yearly:generation,EU,mix,,net_imports,,2017-01-01,2017-12-31,-4.55,TWh,,,primary
@@ -273,7 +273,7 @@ ember:yearly:generation,EU,mix,,other_fossil,,2021-01-01,2021-12-31,100.41,TWh,,
 ember:yearly:generation,EU,mix,,other_fossil,,2022-01-01,2022-12-31,105.87,TWh,,,primary
 ember:yearly:generation,EU,mix,,other_fossil,,2023-01-01,2023-12-31,91.08,TWh,,,primary
 ember:yearly:generation,EU,mix,,other_fossil,,2024-01-01,2024-12-31,89.11,TWh,,,primary
-ember:yearly:generation,EU,mix,,other_fossil,,2025-01-01,2025-12-31,87.417,TWh,,,primary
+ember:yearly:generation,EU,mix,,other_fossil,,2025-01-01,2025-12-31,86.789,TWh,,,primary
 ember:yearly:generation,EU,mix,,other_renewables,,2015-01-01,2015-12-31,7.09,TWh,,,primary
 ember:yearly:generation,EU,mix,,other_renewables,,2016-01-01,2016-12-31,7.23,TWh,,,primary
 ember:yearly:generation,EU,mix,,other_renewables,,2017-01-01,2017-12-31,7.23,TWh,,,primary
@@ -295,7 +295,7 @@ ember:yearly:generation,EU,mix,,solar,,2021-01-01,2021-12-31,163.091,TWh,,,prima
 ember:yearly:generation,EU,mix,,solar,,2022-01-01,2022-12-31,209.769,TWh,,,primary
 ember:yearly:generation,EU,mix,,solar,,2023-01-01,2023-12-31,254.073,TWh,,,primary
 ember:yearly:generation,EU,mix,,solar,,2024-01-01,2024-12-31,307.308,TWh,,,primary
-ember:yearly:generation,EU,mix,,solar,,2025-01-01,2025-12-31,366.392,TWh,,,primary
+ember:yearly:generation,EU,mix,,solar,,2025-01-01,2025-12-31,366.328,TWh,,,primary
 ember:yearly:generation,EU,mix,,total,,2015-01-01,2015-12-31,2870.374,TWh,,,primary
 ember:yearly:generation,EU,mix,,total,,2016-01-01,2016-12-31,2891.407,TWh,,,primary
 ember:yearly:generation,EU,mix,,total,,2017-01-01,2017-12-31,2922.987,TWh,,,primary
@@ -305,8 +305,8 @@ ember:yearly:generation,EU,mix,,total,,2020-01-01,2020-12-31,2753.097,TWh,,,prim
 ember:yearly:generation,EU,mix,,total,,2021-01-01,2021-12-31,2875.031,TWh,,,primary
 ember:yearly:generation,EU,mix,,total,,2022-01-01,2022-12-31,2777.419,TWh,,,primary
 ember:yearly:generation,EU,mix,,total,,2023-01-01,2023-12-31,2710.223,TWh,,,primary
-ember:yearly:generation,EU,mix,,total,,2024-01-01,2024-12-31,2771.789,TWh,,,primary
-ember:yearly:generation,EU,mix,,total,,2025-01-01,2025-12-31,2799.858,TWh,,,primary
+ember:yearly:generation,EU,mix,,total,,2024-01-01,2024-12-31,2771.759,TWh,,,primary
+ember:yearly:generation,EU,mix,,total,,2025-01-01,2025-12-31,2797.427,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2015-01-01,2015-12-31,263.28,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2016-01-01,2016-12-31,266.91,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2017-01-01,2017-12-31,312.43,TWh,,,primary
@@ -316,8 +316,8 @@ ember:yearly:generation,EU,mix,,wind,,2020-01-01,2020-12-31,398.16,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2021-01-01,2021-12-31,386.94,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2022-01-01,2022-12-31,421.83,TWh,,,primary
 ember:yearly:generation,EU,mix,,wind,,2023-01-01,2023-12-31,478.06,TWh,,,primary
-ember:yearly:generation,EU,mix,,wind,,2024-01-01,2024-12-31,489.551,TWh,,,primary
-ember:yearly:generation,EU,mix,,wind,,2025-01-01,2025-12-31,479.71,TWh,,,primary
+ember:yearly:generation,EU,mix,,wind,,2024-01-01,2024-12-31,489.52,TWh,,,primary
+ember:yearly:generation,EU,mix,,wind,,2025-01-01,2025-12-31,478.484,TWh,,,primary
 ember:yearly:generation,GB,mix,,bioenergy,,2015-01-01,2015-12-31,29.26,TWh,,,primary
 ember:yearly:generation,GB,mix,,bioenergy,,2016-01-01,2016-12-31,30.07,TWh,,,primary
 ember:yearly:generation,GB,mix,,bioenergy,,2017-01-01,2017-12-31,31.9,TWh,,,primary

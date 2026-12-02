@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-02",
   "name": "yearly_generation",
-  "raw_sha256": "43db1b75e3ae16eff5fc62a4bfa1f10876efa24af953e0069a939441ea95c616",
-  "retrieved_at": "2026-11-18T05:19:44Z",
+  "raw_sha256": "130295933e12e7918c64a998b71aef07e7c139d470b1c0f520a937a1767b3f81",
+  "retrieved_at": "2026-12-02T05:27:43Z",
   "role": "primary",
   "rows": 819,
   "since": "2015-01-01",

@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-18",
+  "as_of": "2026-12-01",
   "name": "prc_hicp_minr",
-  "raw_sha256": "11ea44a2c0243432b8c949bb910461f965689b4b956d541eaeacfebf8b0472d1",
-  "retrieved_at": "2026-11-19T05:19:15Z",
+  "raw_sha256": "079a740e872c9167babb92139811f90ea4b9ee401ee7b9805da838a56242310c",
+  "retrieved_at": "2026-12-02T05:25:51Z",
   "role": "primary",
   "rows": 1300,
   "since": "2015-01-01",
