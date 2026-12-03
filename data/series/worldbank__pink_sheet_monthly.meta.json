@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-02",
   "name": "pink_sheet_monthly",
-  "raw_sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
-  "retrieved_at": "2026-11-04T05:19:55Z",
+  "raw_sha256": "d7a0549513bec7dc4e3d86973f9ff723082cfd045b2c4a3283b6a4088ecc4e14",
+  "retrieved_at": "2026-12-03T05:27:06Z",
   "role": "primary",
-  "rows": 710,
+  "rows": 715,
   "since": "2015-01-01",
   "source": "worldbank",
   "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
