@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-05",
+  "as_of": "2026-12-04",
   "name": "henry_hub_monthly",
-  "raw_sha256": "67b08ce4f27f0a7750891f7139e84adb930a01c6c271ee3e8c208fe6664c149e",
-  "retrieved_at": "2026-11-05T05:19:05Z",
+  "raw_sha256": "48413eac0ae347ff6829db91522b5bd517dceb1a00ea92977b922f8a0a88cbac",
+  "retrieved_at": "2026-12-04T05:20:37Z",
   "role": "primary",
-  "rows": 142,
+  "rows": 143,
   "since": "2015-01-01",
   "source": "eia",
   "url": "https://api.eia.gov/v2/natural-gas/pri/fut/data/?api_key=REDACTED&frequency=monthly&data[0]=value&facets[series][]=RNGWHHD&start=2015-01&length=5000"

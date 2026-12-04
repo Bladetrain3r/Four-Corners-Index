@@ -1,5 +1,4 @@
 series_id,region,layer,buyer_type,fuel,component,period_start,period_end,value,unit,currency,source_flag,confidence
-ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-02,2024-12-02,7.6421,CNY/EUR,CNY,,primary
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-03,2024-12-03,7.6589,CNY/EUR,CNY,,primary
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-04,2024-12-04,7.6285,CNY/EUR,CNY,,primary
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-05,2024-12-05,7.6577,CNY/EUR,CNY,,primary
@@ -19,7 +18,6 @@ ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-24,2024-12-24,7.5843,CNY/EUR,CNY,,primar
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-27,2024-12-27,7.6169,CNY/EUR,CNY,,primary
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-30,2024-12-30,7.6234,CNY/EUR,CNY,,primary
 ecb:EXR:D:CNY:EUR,CNY,driver,,,,2024-12-31,2024-12-31,7.5833,CNY/EUR,CNY,,primary
-ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-02,2024-12-02,0.82898,GBP/EUR,GBP,,primary
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-03,2024-12-03,0.83123,GBP/EUR,GBP,,primary
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-04,2024-12-04,0.8283,GBP/EUR,GBP,,primary
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-05,2024-12-05,0.828,GBP/EUR,GBP,,primary
@@ -39,7 +37,6 @@ ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-24,2024-12-24,0.82805,GBP/EUR,GBP,,prima
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-27,2024-12-27,0.83098,GBP/EUR,GBP,,primary
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-30,2024-12-30,0.8295,GBP/EUR,GBP,,primary
 ecb:EXR:D:GBP:EUR,GBP,driver,,,,2024-12-31,2024-12-31,0.82918,GBP/EUR,GBP,,primary
-ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-02,2024-12-02,1.0507,USD/EUR,USD,,primary
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-03,2024-12-03,1.0512,USD/EUR,USD,,primary
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-04,2024-12-04,1.0492,USD/EUR,USD,,primary
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-05,2024-12-05,1.054,USD/EUR,USD,,primary
@@ -59,7 +56,6 @@ ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-24,2024-12-24,1.0395,USD/EUR,USD,,primar
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-27,2024-12-27,1.0435,USD/EUR,USD,,primary
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-30,2024-12-30,1.0444,USD/EUR,USD,,primary
 ecb:EXR:D:USD:EUR,USD,driver,,,,2024-12-31,2024-12-31,1.0389,USD/EUR,USD,,primary
-ecb:EXR:D:ZAR:EUR,ZAR,driver,,,,2024-12-02,2024-12-02,19.1038,ZAR/EUR,ZAR,,primary
 ecb:EXR:D:ZAR:EUR,ZAR,driver,,,,2024-12-03,2024-12-03,19.0304,ZAR/EUR,ZAR,,primary
 ecb:EXR:D:ZAR:EUR,ZAR,driver,,,,2024-12-04,2024-12-04,19.0679,ZAR/EUR,ZAR,,primary
 ecb:EXR:D:ZAR:EUR,ZAR,driver,,,,2024-12-05,2024-12-05,19.0427,ZAR/EUR,ZAR,,primary

@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "name": "prices_monthly",
-  "raw_sha256": "86e75fd32b0a1992c21c7eb2a13e1ed08692231f84dbb3eca7bc3f4d12214755",
-  "retrieved_at": "2026-12-03T05:26:58Z",
+  "raw_sha256": "cb00c22534f0772214e113b92b2e154bfc92c7cbb7a745753e282921b395f319",
+  "retrieved_at": "2026-12-04T05:20:43Z",
   "role": "primary",
-  "rows": 4133,
+  "rows": 4135,
   "since": "2015-01-01",
   "source": "ember",
   "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_monthly.csv"
