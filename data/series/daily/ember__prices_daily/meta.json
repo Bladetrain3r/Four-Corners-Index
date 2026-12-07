@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-06",
-  "cutoff": "2024-12-05",
+  "as_of": "2026-12-07",
+  "cutoff": "2024-12-07",
   "keep_days": 730,
   "months": 25,
   "name": "prices_daily",
-  "raw_sha256": "e9d5cbdc01b4ec4da049b76d752ff27c549fcf43364ff6ab3743144acd31aa61",
-  "retrieved_at": "2026-12-06T05:18:49Z",
+  "raw_sha256": "8e0dcc42275be12bbc4a4f38e09f5253c67c86ec61ae524962adc50593eaf91e",
+  "retrieved_at": "2026-12-07T05:22:13Z",
   "role": "primary",
-  "rows": 22732,
+  "rows": 22709,
   "source": "ember",
   "url": "https://files.ember-energy.org/public-downloads/price/outputs/european_wholesale_electricity_price_data_daily.csv"
 }
