@@ -1,13 +1,13 @@
 {
-  "as_of": "2026-12-05",
-  "cutoff": "2024-12-04",
+  "as_of": "2026-12-08",
+  "cutoff": "2024-12-07",
   "keep_days": 730,
   "months": 25,
   "name": "exr_daily",
-  "raw_sha256": "aa33dfce07065d4dbd785b0776497dfd9ab9b439db69788131feb92216ac752a",
-  "retrieved_at": "2026-12-05T05:18:59Z",
+  "raw_sha256": "ffdb659fc75dac89c3a6fc9612d6795c124cc37c1b5298444794a12961604759",
+  "retrieved_at": "2026-12-08T05:20:51Z",
   "role": "primary",
-  "rows": 2044,
+  "rows": 2036,
   "source": "ecb",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CNY+ZAR+GBP.EUR.SP00.A?startPeriod=2015-01-01&format=csvdata&detail=dataonly"
 }
