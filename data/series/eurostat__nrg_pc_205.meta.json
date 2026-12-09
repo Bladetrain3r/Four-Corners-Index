@@ -1,8 +1,8 @@
 {
   "as_of": "2026-10-19",
   "name": "nrg_pc_205",
-  "raw_sha256": "f93947a785f660aaa2febd9da716367a381a8d7023e13accf2f24cd1cea8fbc5",
-  "retrieved_at": "2026-10-20T05:27:16Z",
+  "raw_sha256": "a1cc5358ac2fe3a4f53635729b0fed3ca089ad43a2dcdb6e6a901758829ae694",
+  "retrieved_at": "2026-12-09T05:23:54Z",
   "role": "primary",
   "rows": 1932,
   "since": "2015-01-01",

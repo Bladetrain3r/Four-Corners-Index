@@ -1,8 +1,8 @@
 {
   "as_of": "2026-10-22",
   "name": "nrg_cb_e",
-  "raw_sha256": "d7edf54b05278a8a80288a6dc6c97b8e9fb21e0bce1f0fc6d62b4321a5c59011",
-  "retrieved_at": "2026-10-23T05:26:38Z",
+  "raw_sha256": "aa9a6b1ff9188db164d27c9c1a95216a08772478d3e7fc878c4cf23f1d609237",
+  "retrieved_at": "2026-12-09T05:23:58Z",
   "role": "primary",
   "rows": 615,
   "since": "2015-01-01",
