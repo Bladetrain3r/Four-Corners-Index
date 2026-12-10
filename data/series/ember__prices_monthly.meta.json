@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "name": "prices_monthly",
-  "raw_sha256": "aa797a5453a04eeeb72ea537fede1b15dc5b07753e0c7a700fc6e2bd10a8d420",
-  "retrieved_at": "2026-12-09T05:24:09Z",
+  "raw_sha256": "98aa099df708175508bc8aeb58a4dee3a5804e7b6c78d38ca460365c7a9abf91",
+  "retrieved_at": "2026-12-10T05:24:50Z",
   "role": "primary",
   "rows": 4135,
   "since": "2015-01-01",
