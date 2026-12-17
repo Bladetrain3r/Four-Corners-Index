@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-10-22",
+  "as_of": "2026-12-16",
   "name": "nrg_cb_e",
-  "raw_sha256": "aa9a6b1ff9188db164d27c9c1a95216a08772478d3e7fc878c4cf23f1d609237",
-  "retrieved_at": "2026-12-09T05:23:58Z",
+  "raw_sha256": "b920d56e8165119865ea3cc2409dc953e870266d79709a1836a5f110fb2ee3e4",
+  "retrieved_at": "2026-12-17T05:18:40Z",
   "role": "primary",
-  "rows": 615,
+  "rows": 613,
   "since": "2015-01-01",
   "source": "eurostat",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_cb_e?geo=EU27_2020&geo=BE&geo=BG&geo=CZ&geo=DK&geo=DE&geo=EE&geo=IE&geo=EL&geo=ES&geo=FR&geo=HR&geo=IT&geo=CY&geo=LV&geo=LT&geo=LU&geo=HU&geo=MT&geo=NL&geo=AT&geo=PL&geo=PT&geo=RO&geo=SI&geo=SK&geo=FI&geo=SE&nrg_bal=FC&nrg_bal=ID&siec=E7000&unit=GWH&sinceTimePeriod=2013&format=JSON"

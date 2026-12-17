@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-11-11",
+  "as_of": "2026-12-16",
   "name": "wdi_pm25",
-  "raw_sha256": "7377e1bc57c950ffca723cb8ea54a76b80d32489db7807cb524f89244b2623de",
-  "retrieved_at": "2026-11-12T05:21:08Z",
+  "raw_sha256": "f6e2da1d8bc2ca24cd64535df382aba503e8fca0269ebc9e6e17cd2316dcd166",
+  "retrieved_at": "2026-12-17T05:21:28Z",
   "role": "primary",
   "rows": 204,
   "since": "1990-01-01",
