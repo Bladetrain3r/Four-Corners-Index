@@ -1,28 +1,30 @@
 {
  "sources": {
   "desnz": {
-   "last_good": "2026-12-17",
+   "last_good": "2026-12-18",
    "status": "ok"
   },
   "ecb": {
-   "last_good": "2026-12-17",
+   "last_good": "2026-12-18",
    "status": "ok"
   },
   "eia": {
-   "last_good": "2026-12-17",
+   "last_good": "2026-12-18",
    "status": "ok"
   },
   "ember": {
-   "last_good": "2026-12-17",
+   "last_good": "2026-12-18",
    "status": "ok"
   },
   "eurostat": {
-   "last_good": "2026-12-17",
+   "last_good": "2026-12-18",
    "status": "ok"
   },
   "worldbank": {
+   "failing_since": "2026-12-18",
    "last_good": "2026-12-17",
-   "status": "ok"
+   "message": "wdi_pm25: [worldbank] GET https://api.worldbank.org/v2/country/CHN;EUU;GBR;RUS;USA;ZAF/indicator/EN.ATM.PM25.MC.M3?format=json&per_page=500&date=1990:2030 failed after 4 attempts, HTTP 502: error code: 502 ",
+   "status": "failed"
   }
  }
 }

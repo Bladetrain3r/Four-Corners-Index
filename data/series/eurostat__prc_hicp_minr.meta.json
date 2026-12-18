@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-17",
   "name": "prc_hicp_minr",
-  "raw_sha256": "079a740e872c9167babb92139811f90ea4b9ee401ee7b9805da838a56242310c",
-  "retrieved_at": "2026-12-02T05:25:51Z",
+  "raw_sha256": "7e438c713b08acfa41dd8370bc240e9265f3522bfbf5b8b24a53ea9d7116b45e",
+  "retrieved_at": "2026-12-18T05:18:40Z",
   "role": "primary",
-  "rows": 1300,
+  "rows": 1316,
   "since": "2015-01-01",
   "source": "eurostat",
   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/prc_hicp_minr?geo=EU&geo=EA&geo=DE&geo=FR&geo=IT&geo=ES&geo=PL&geo=NL&coicop18=CP0451&unit=I25&unit=RCH_A&sinceTimePeriod=2020-01&format=JSON"
