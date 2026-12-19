@@ -1,23 +1,23 @@
 {
  "sources": {
   "desnz": {
-   "last_good": "2026-12-18",
+   "last_good": "2026-12-19",
    "status": "ok"
   },
   "ecb": {
-   "last_good": "2026-12-18",
+   "last_good": "2026-12-19",
    "status": "ok"
   },
   "eia": {
-   "last_good": "2026-12-18",
+   "last_good": "2026-12-19",
    "status": "ok"
   },
   "ember": {
-   "last_good": "2026-12-18",
+   "last_good": "2026-12-19",
    "status": "ok"
   },
   "eurostat": {
-   "last_good": "2026-12-18",
+   "last_good": "2026-12-19",
    "status": "ok"
   },
   "worldbank": {
