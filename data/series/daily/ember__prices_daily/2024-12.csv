@@ -1,7 +1,4 @@
 series_id,region,layer,buyer_type,fuel,component,period_start,period_end,value,unit,currency,source_flag,confidence
-ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-18,2024-12-18,118.52,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-19,2024-12-19,106.74,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-20,2024-12-20,90.35,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-21,2024-12-21,64.44,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-22,2024-12-22,76.28,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-23,2024-12-23,88.72,EUR/MWh,EUR,,primary
@@ -13,9 +10,6 @@ ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-28,2024-12-28,123.43,EUR
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-29,2024-12-29,115.68,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-30,2024-12-30,121.6,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,AT,cost,wholesale,,,2024-12-31,2024-12-31,121.42,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-18,2024-12-18,57.44,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-19,2024-12-19,61.03,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-20,2024-12-20,79.15,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-21,2024-12-21,29.45,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-22,2024-12-22,27.48,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-23,2024-12-23,68.69,EUR/MWh,EUR,,primary
@@ -27,9 +21,6 @@ ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-28,2024-12-28,121.98,EUR
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-29,2024-12-29,112.26,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-30,2024-12-30,98.34,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BE,cost,wholesale,,,2024-12-31,2024-12-31,64.72,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-18,2024-12-18,153.4,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-19,2024-12-19,121.61,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-20,2024-12-20,97.7,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-21,2024-12-21,87.18,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-22,2024-12-22,106.35,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-23,2024-12-23,105.02,EUR/MWh,EUR,,primary
@@ -41,9 +32,6 @@ ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-28,2024-12-28,130.8,EUR/
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-29,2024-12-29,128.14,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-30,2024-12-30,141.51,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,BG,cost,wholesale,,,2024-12-31,2024-12-31,141.28,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-18,2024-12-18,120.33,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-19,2024-12-19,114.17,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-20,2024-12-20,106.12,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-21,2024-12-21,103.4,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-22,2024-12-22,97.36,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-23,2024-12-23,100.72,EUR/MWh,EUR,,primary
@@ -55,9 +43,6 @@ ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-28,2024-12-28,119.34,EUR
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-29,2024-12-29,109.58,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-30,2024-12-30,124.62,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CH,cost,wholesale,,,2024-12-31,2024-12-31,113.52,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-18,2024-12-18,99.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-19,2024-12-19,87.51,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-20,2024-12-20,90.32,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-21,2024-12-21,86.75,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-22,2024-12-22,94.29,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-23,2024-12-23,95.93,EUR/MWh,EUR,,primary
@@ -69,9 +54,6 @@ ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-28,2024-12-28,121.8,EUR/
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-29,2024-12-29,107.48,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-30,2024-12-30,111.68,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,CZ,cost,wholesale,,,2024-12-31,2024-12-31,111.57,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-18,2024-12-18,52.56,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-19,2024-12-19,53.55,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-20,2024-12-20,75.54,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-21,2024-12-21,20.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-22,2024-12-22,24.15,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-23,2024-12-23,61.47,EUR/MWh,EUR,,primary
@@ -83,9 +65,6 @@ ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-28,2024-12-28,122.68,EUR
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-29,2024-12-29,102.96,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-30,2024-12-30,77.27,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DE,cost,wholesale,,,2024-12-31,2024-12-31,60.09,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-18,2024-12-18,29.68,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-19,2024-12-19,28.53,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-20,2024-12-20,33.33,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-21,2024-12-21,21.0,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-22,2024-12-22,24.71,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-23,2024-12-23,61.47,EUR/MWh,EUR,,primary
@@ -97,9 +76,6 @@ ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-28,2024-12-28,122.34,EUR
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-29,2024-12-29,44.89,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-30,2024-12-30,28.92,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,DK,cost,wholesale,,,2024-12-31,2024-12-31,32.61,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-18,2024-12-18,139.26,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-19,2024-12-19,33.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-20,2024-12-20,45.03,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-21,2024-12-21,41.27,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-22,2024-12-22,23.54,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-23,2024-12-23,103.54,EUR/MWh,EUR,,primary
@@ -111,9 +87,6 @@ ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-28,2024-12-28,123.6,EUR/
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-29,2024-12-29,57.85,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-30,2024-12-30,38.01,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EE,cost,wholesale,,,2024-12-31,2024-12-31,48.19,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-18,2024-12-18,149.82,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-19,2024-12-19,121.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-20,2024-12-20,98.17,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-21,2024-12-21,88.89,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-22,2024-12-22,110.0,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-23,2024-12-23,96.61,EUR/MWh,EUR,,primary
@@ -125,9 +98,6 @@ ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-28,2024-12-28,119.32,EUR
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-29,2024-12-29,127.15,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-30,2024-12-30,139.99,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,EL,cost,wholesale,,,2024-12-31,2024-12-31,139.13,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-18,2024-12-18,111.7,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-19,2024-12-19,77.71,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-20,2024-12-20,115.0,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-21,2024-12-21,93.67,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-22,2024-12-22,50.46,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-23,2024-12-23,49.4,EUR/MWh,EUR,,primary
@@ -139,9 +109,6 @@ ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-28,2024-12-28,133.31,EUR
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-29,2024-12-29,135.95,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-30,2024-12-30,141.08,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ES,cost,wholesale,,,2024-12-31,2024-12-31,135.42,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-18,2024-12-18,131.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-19,2024-12-19,22.33,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-20,2024-12-20,36.75,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-21,2024-12-21,41.27,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-22,2024-12-22,23.29,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-23,2024-12-23,72.43,EUR/MWh,EUR,,primary
@@ -153,9 +120,6 @@ ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-28,2024-12-28,4.65,EUR/M
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-29,2024-12-29,1.12,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-30,2024-12-30,2.16,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FI,cost,wholesale,,,2024-12-31,2024-12-31,9.32,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-18,2024-12-18,56.77,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-19,2024-12-19,60.27,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-20,2024-12-20,79.47,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-21,2024-12-21,31.36,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-22,2024-12-22,25.04,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-23,2024-12-23,68.42,EUR/MWh,EUR,,primary
@@ -167,9 +131,6 @@ ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-28,2024-12-28,120.37,EUR
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-29,2024-12-29,112.96,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-30,2024-12-30,117.88,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,FR,cost,wholesale,,,2024-12-31,2024-12-31,95.56,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-18,2024-12-18,73.16,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-19,2024-12-19,77.97,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-20,2024-12-20,89.6,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-21,2024-12-21,30.77,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-22,2024-12-22,25.76,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-23,2024-12-23,91.54,EUR/MWh,EUR,,primary
@@ -181,9 +142,6 @@ ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-28,2024-12-28,122.7,EUR/
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-29,2024-12-29,107.89,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-30,2024-12-30,106.83,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,GB,cost,wholesale,,,2024-12-31,2024-12-31,63.24,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-18,2024-12-18,138.51,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-19,2024-12-19,114.03,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-20,2024-12-20,95.39,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-21,2024-12-21,77.83,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-22,2024-12-22,93.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-23,2024-12-23,97.93,EUR/MWh,EUR,,primary
@@ -195,9 +153,6 @@ ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-28,2024-12-28,127.66,EUR
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-29,2024-12-29,123.81,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-30,2024-12-30,134.33,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HR,cost,wholesale,,,2024-12-31,2024-12-31,133.65,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-18,2024-12-18,155.76,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-19,2024-12-19,123.2,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-20,2024-12-20,99.66,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-21,2024-12-21,88.11,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-22,2024-12-22,111.4,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-23,2024-12-23,104.98,EUR/MWh,EUR,,primary
@@ -209,9 +164,6 @@ ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-28,2024-12-28,132.29,EUR
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-29,2024-12-29,130.65,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-30,2024-12-30,143.9,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,HU,cost,wholesale,,,2024-12-31,2024-12-31,140.48,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-18,2024-12-18,100.28,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-19,2024-12-19,116.09,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-20,2024-12-20,110.79,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-21,2024-12-21,108.62,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-22,2024-12-22,32.13,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-23,2024-12-23,32.58,EUR/MWh,EUR,,primary
@@ -223,9 +175,6 @@ ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-28,2024-12-28,142.55,EUR
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-29,2024-12-29,162.06,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-30,2024-12-30,110.02,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IE,cost,wholesale,,,2024-12-31,2024-12-31,99.05,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-18,2024-12-18,128.82,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-19,2024-12-19,119.14,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-20,2024-12-20,114.21,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-21,2024-12-21,100.86,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-22,2024-12-22,107.85,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-23,2024-12-23,94.38,EUR/MWh,EUR,,primary
@@ -237,9 +186,6 @@ ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-28,2024-12-28,128.93,EUR
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-29,2024-12-29,143.42,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-30,2024-12-30,147.54,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,IT,cost,wholesale,,,2024-12-31,2024-12-31,137.89,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-18,2024-12-18,139.26,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-19,2024-12-19,33.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-20,2024-12-20,44.68,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-21,2024-12-21,37.17,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-22,2024-12-22,23.35,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-23,2024-12-23,103.54,EUR/MWh,EUR,,primary
@@ -251,9 +197,6 @@ ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-28,2024-12-28,123.6,EUR/
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-29,2024-12-29,57.85,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-30,2024-12-30,37.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LT,cost,wholesale,,,2024-12-31,2024-12-31,47.97,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-18,2024-12-18,52.56,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-19,2024-12-19,53.55,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-20,2024-12-20,75.54,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-21,2024-12-21,20.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-22,2024-12-22,24.15,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-23,2024-12-23,61.47,EUR/MWh,EUR,,primary
@@ -265,9 +208,6 @@ ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-28,2024-12-28,122.68,EUR
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-29,2024-12-29,102.96,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-30,2024-12-30,77.27,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LU,cost,wholesale,,,2024-12-31,2024-12-31,60.09,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-18,2024-12-18,139.26,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-19,2024-12-19,33.67,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-20,2024-12-20,45.03,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-21,2024-12-21,41.27,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-22,2024-12-22,23.54,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-23,2024-12-23,103.54,EUR/MWh,EUR,,primary
@@ -279,9 +219,6 @@ ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-28,2024-12-28,123.6,EUR/
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-29,2024-12-29,57.85,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-30,2024-12-30,38.01,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,LV,cost,wholesale,,,2024-12-31,2024-12-31,48.19,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-18,2024-12-18,142.36,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-19,2024-12-19,127.42,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-20,2024-12-20,106.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-21,2024-12-21,95.03,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-22,2024-12-22,86.05,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-23,2024-12-23,106.65,EUR/MWh,EUR,,primary
@@ -293,9 +230,6 @@ ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-28,2024-12-28,128.12,EUR
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-29,2024-12-29,115.87,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-30,2024-12-30,133.63,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,ME,cost,wholesale,,,2024-12-31,2024-12-31,144.16,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-18,2024-12-18,154.31,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-19,2024-12-19,138.73,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-20,2024-12-20,111.3,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-21,2024-12-21,99.05,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-22,2024-12-22,97.81,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-23,2024-12-23,117.27,EUR/MWh,EUR,,primary
@@ -307,9 +241,6 @@ ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-28,2024-12-28,123.1,EUR/
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-29,2024-12-29,125.85,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-30,2024-12-30,133.78,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,MK,cost,wholesale,,,2024-12-31,2024-12-31,148.33,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-18,2024-12-18,60.26,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-19,2024-12-19,69.97,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-20,2024-12-20,82.12,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-21,2024-12-21,32.48,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-22,2024-12-22,28.14,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-23,2024-12-23,70.69,EUR/MWh,EUR,,primary
@@ -321,9 +252,6 @@ ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-28,2024-12-28,122.35,EUR
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-29,2024-12-29,109.79,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-30,2024-12-30,87.6,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NL,cost,wholesale,,,2024-12-31,2024-12-31,72.0,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-18,2024-12-18,21.65,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-19,2024-12-19,19.68,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-20,2024-12-20,20.74,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-21,2024-12-21,17.6,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-22,2024-12-22,18.64,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-23,2024-12-23,34.77,EUR/MWh,EUR,,primary
@@ -335,9 +263,6 @@ ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-28,2024-12-28,20.3,EUR/M
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-29,2024-12-29,17.18,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-30,2024-12-30,21.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,NO,cost,wholesale,,,2024-12-31,2024-12-31,22.66,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-18,2024-12-18,106.11,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-19,2024-12-19,64.71,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-20,2024-12-20,70.64,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-21,2024-12-21,57.69,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-22,2024-12-22,61.96,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-23,2024-12-23,121.74,EUR/MWh,EUR,,primary
@@ -349,9 +274,6 @@ ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-28,2024-12-28,122.05,EUR
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-29,2024-12-29,97.29,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-30,2024-12-30,61.57,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PL,cost,wholesale,,,2024-12-31,2024-12-31,52.99,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-18,2024-12-18,111.7,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-19,2024-12-19,81.59,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-20,2024-12-20,115.0,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-21,2024-12-21,93.67,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-22,2024-12-22,50.46,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-23,2024-12-23,49.4,EUR/MWh,EUR,,primary
@@ -363,9 +285,6 @@ ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-28,2024-12-28,133.31,EUR
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-29,2024-12-29,135.95,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-30,2024-12-30,141.08,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,PT,cost,wholesale,,,2024-12-31,2024-12-31,135.42,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-18,2024-12-18,154.01,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-19,2024-12-19,121.61,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-20,2024-12-20,97.7,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-21,2024-12-21,87.18,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-22,2024-12-22,106.35,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-23,2024-12-23,105.02,EUR/MWh,EUR,,primary
@@ -377,9 +296,6 @@ ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-28,2024-12-28,130.8,EUR/
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-29,2024-12-29,128.14,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-30,2024-12-30,141.51,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RO,cost,wholesale,,,2024-12-31,2024-12-31,141.28,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-18,2024-12-18,155.34,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-19,2024-12-19,136.6,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-20,2024-12-20,120.99,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-21,2024-12-21,110.36,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-22,2024-12-22,115.08,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-23,2024-12-23,126.78,EUR/MWh,EUR,,primary
@@ -391,9 +307,6 @@ ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-28,2024-12-28,133.19,EUR
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-29,2024-12-29,135.07,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-30,2024-12-30,138.56,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,RS,cost,wholesale,,,2024-12-31,2024-12-31,142.56,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-18,2024-12-18,27.95,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-19,2024-12-19,18.94,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-20,2024-12-20,23.64,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-21,2024-12-21,18.79,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-22,2024-12-22,20.0,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-23,2024-12-23,51.29,EUR/MWh,EUR,,primary
@@ -405,9 +318,6 @@ ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-28,2024-12-28,13.07,EUR/
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-29,2024-12-29,0.97,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-30,2024-12-30,11.98,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SE,cost,wholesale,,,2024-12-31,2024-12-31,15.33,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-18,2024-12-18,130.71,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-19,2024-12-19,113.05,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-20,2024-12-20,93.62,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-21,2024-12-21,74.35,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-22,2024-12-22,87.45,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-23,2024-12-23,94.89,EUR/MWh,EUR,,primary
@@ -419,9 +329,6 @@ ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-28,2024-12-28,125.49,EUR
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-29,2024-12-29,121.16,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-30,2024-12-30,130.87,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SI,cost,wholesale,,,2024-12-31,2024-12-31,129.43,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-18,2024-12-18,165.8,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-19,2024-12-19,120.41,EUR/MWh,EUR,,primary
-ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-20,2024-12-20,104.5,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-21,2024-12-21,90.21,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-22,2024-12-22,121.83,EUR/MWh,EUR,,primary
 ember:daily:day_ahead_price,SK,cost,wholesale,,,2024-12-23,2024-12-23,111.4,EUR/MWh,EUR,,primary
