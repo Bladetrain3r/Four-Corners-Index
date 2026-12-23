@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-12-23",
   "name": "retail_price",
-  "raw_sha256": "e9cd5b3d10df9a0bef42df94abd857e1f3153e46b3763a351580ee42510ef373",
-  "retrieved_at": "2026-11-28T05:18:53Z",
+  "raw_sha256": "96737fa4edf76eaabda2288abbcd8cae2b436c49cf0a458249ff3b63f023de0c",
+  "retrieved_at": "2026-12-23T05:18:40Z",
   "role": "primary",
-  "rows": 282,
+  "rows": 284,
   "since": "2015-01-01",
   "source": "eia",
   "url": "https://api.eia.gov/v2/electricity/retail-sales/data/?api_key=REDACTED&frequency=monthly&data[0]=price&facets[stateid][]=US&start=2015-01&length=5000&facets[sectorid][]=RES&facets[sectorid][]=IND"

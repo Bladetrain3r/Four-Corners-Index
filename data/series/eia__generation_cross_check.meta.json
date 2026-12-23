@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-23",
   "name": "generation_cross_check",
-  "raw_sha256": "513d8011f466948128471d3e11f24c9e25cb99c28a4026f0127760427ab3263a",
-  "retrieved_at": "2026-11-25T05:21:27Z",
+  "raw_sha256": "5a3fd0b7ea85dd8bb48a2647c45171350ae1f3f96d89593f35aa83f3ff037965",
+  "retrieved_at": "2026-12-23T05:18:45Z",
   "role": "cross_check",
-  "rows": 1692,
+  "rows": 1704,
   "since": "2015-01-01",
   "source": "eia",
   "url": "https://api.eia.gov/v2/electricity/electric-power-operational-data/data/?api_key=REDACTED&frequency=monthly&data[0]=generation&facets[location][]=US&facets[sectorid][]=99&start=2015-01&length=5000&facets[fueltypeid][]=ALL&facets[fueltypeid][]=NG&facets[fueltypeid][]=COL&facets[fueltypeid][]=NUC&facets[fueltypeid][]=WND&facets[fueltypeid][]=SUN&facets[fueltypeid][]=HYC&facets[fueltypeid][]=PET&facets[fueltypeid][]=BIO&facets[fueltypeid][]=GEO&facets[fueltypeid][]=OTH&facets[fueltypeid][]=HPS"
