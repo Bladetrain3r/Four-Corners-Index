@@ -1,9 +1,4 @@
 series_id,region,layer,buyer_type,fuel,component,period_start,period_end,value,unit,currency,source_flag,confidence
-natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-16,2024-12-16,2.87,USD/MMBtu,USD,,primary
-natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-17,2024-12-17,2.85,USD/MMBtu,USD,,primary
-natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-18,2024-12-18,3.01,USD/MMBtu,USD,,primary
-natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-19,2024-12-19,3.15,USD/MMBtu,USD,,primary
-natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-20,2024-12-20,3.1,USD/MMBtu,USD,,primary
 natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-23,2024-12-23,2.89,USD/MMBtu,USD,,primary
 natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-24,2024-12-24,2.95,USD/MMBtu,USD,,primary
 natural-gas/pri/fut:RNGWHHD:daily,US,driver,,gas,,2024-12-26,2024-12-26,2.96,USD/MMBtu,USD,,primary
