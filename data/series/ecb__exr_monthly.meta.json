@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2027-01-01",
   "name": "exr_monthly",
-  "raw_sha256": "cec39f2fcb00cd18fb58bde0252d54c9a5722533a234f91fb99778a34b4f90ec",
-  "retrieved_at": "2026-12-01T05:28:26Z",
+  "raw_sha256": "4a3367ca99c54b5cc2fc9c9bd0eb7f02f5706723f85aa81552d18b20afdd5600",
+  "retrieved_at": "2027-01-01T05:23:42Z",
   "role": "primary",
-  "rows": 572,
+  "rows": 576,
   "since": "2015-01-01",
   "source": "ecb",
   "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.USD+CNY+ZAR+GBP.EUR.SP00.A?startPeriod=2015-01&format=csvdata&detail=dataonly"
